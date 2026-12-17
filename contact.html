@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Senne Van Ginckel</title>
+  <meta name="description" content="Neem contact op met Senne Van Ginckel voor vragen over systeem- en netwerkbeheer, webservers of samenwerkingen." />
+  <link rel="canonical" href="https://senne-van-ginckel.netlify.app/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Senne Van Ginckel" />
+  <meta property="og:description" content="Stuur een bericht naar Senne Van Ginckel over systeem- en netwerkbeheer, webservers of samenwerkingen." />
+  <meta property="og:url" content="https://senne-van-ginckel.netlify.app/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="images/logo-svg.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+  <script src="js/script.js" defer></script>
+  <script src="js/kaart.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#hoofdinhoud">Ga naar hoofdinhoud</a>
+
+  <div class="swiss-shell">
+    <!-- Header -->
+    <header class="swiss-header">
+      <div class="header-bar">
+        <a href="index.html" class="brand">
+          <img src="images/logo-svg.svg" alt="" width="32" height="32" />
+          <span class="brand-text">
+            <span class="brand-name">Senne Van Ginckel</span>
+            <span class="brand-role">Systeem- &amp; Netwerkbeheer</span>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Hoofdnavigatie">
+          <a href="index.html" class="nav-cell">
+            <span class="nav-num">01</span>
+            <span class="nav-label">Info</span>
+          </a>
+          <a href="projecten.html" class="nav-cell">
+            <span class="nav-num">02</span>
+            <span class="nav-label">Portfolio</span>
+          </a>
+          <a href="contact.html" class="nav-cell" aria-current="page">
+            <span class="nav-num">03</span>
+            <span class="nav-label">Contact</span>
+          </a>
+          <span class="nav-loc">
+            <span class="loc-dot" aria-hidden="true"></span>
+            <span>Sint-Lenaarts / BE</span>
+          </span>
+        </nav>
+
+        <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav">
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <nav id="mobile-nav" class="nav-mobile" aria-label="Mobiele navigatie" hidden>
+        <ul class="nav-mobile-list">
+          <li><a href="index.html" class="nav-mobile-link"><span>Info</span><span>01</span></a></li>
+          <li><a href="projecten.html" class="nav-mobile-link"><span>Portfolio</span><span>02</span></a></li>
+          <li><a href="contact.html" class="nav-mobile-link" aria-current="page"><span>Contact</span><span>03</span></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main id="hoofdinhoud" class="swiss-main">
+      <section class="page-banner">
+        <h1 class="page-title">
+          <span class="mono-index" style="margin-right: 12px;">03 /</span>Contact — Laten we praten.
+        </h1>
+        <p class="page-subtitle">Vragen, projecten of samenwerking</p>
+      </section>
+
+      <section class="contact-grid" aria-label="Contactgegevens en formulier">
+        <!-- Linkerkolom: info + Leaflet-kaart + links -->
+        <div class="contact-info">
+          <p class="cell-body">
+            Heb je een vraag over een project, netwerkbeheer of wil je samenwerken? Stuur gerust een bericht via het formulier ik reageer meestal binnen 3 dagen.
+          </p>
+
+          <div class="info-pairs">
+            <div class="info-pair">
+              <span class="spec-label">Locatie</span>
+              <span class="spec-value">Sint-Lenaarts, België</span>
+            </div>
+            <div class="info-pair">
+              <span class="spec-label">Reactietijd</span>
+              <span class="spec-value">± 3 dagen</span>
+            </div>
+          </div>
+
+          <div>
+            <p class="mono-meta" style="margin: 0 0 10px;">// Regio Sint-Lenaarts, BE</p>
+            <div class="media-frame">
+              <div id="kaart" class="map-box" role="region" aria-label="Interactieve kaart van de regio Sint-Lenaarts, België"></div>
+              <noscript>
+                <p class="mono-meta" style="padding: 12px; margin: 0;">
+                  Schakel JavaScript in om de interactieve kaart van Sint-Lenaarts, België te bekijken.
+                </p>
+              </noscript>
+            </div>
+          </div>
+
+          <div style="padding-top: 16px; border-top: 1px solid var(--ink-subtle);">
+            <p class="mono-meta" style="margin: 0 0 8px;">// Links</p>
+            <ul class="social-links">
+              <li>
+                <a href="https://www.linkedin.com/in/senne-van-ginckel-29a315447/" target="_blank" rel="noopener noreferrer" class="text-link">
+                  <span>LinkedIn</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/herosenne" target="_blank" rel="noopener noreferrer" class="text-link">
+                  <span>GitHub</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Rechterkolom: Netlify Form -->
+        <div class="contact-form-col">
+          <form id="contact-form" name="contact" method="POST" action="/succes.html" data-netlify="true" netlify-honeypot="bot-field" class="form-stack" novalidate>
+            <input type="hidden" name="form-name" value="contact" />
+            <p class="hidden-honeypot">
+              <label>Laat dit veld leeg: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+            </p>
+
+            <div class="field-group">
+              <label for="naam" class="field-label">Naam</label>
+              <input type="text" id="naam" name="naam" autocomplete="name" required placeholder="Je naam" class="field" aria-describedby="naam-error" />
+              <p id="naam-error" class="field-error" role="status"></p>
+            </div>
+
+            <div class="field-group">
+              <label for="email" class="field-label">E-mailadres</label>
+              <input type="email" id="email" name="email" autocomplete="email" required placeholder="naam@bedrijf.be" class="field" aria-describedby="email-error" />
+              <p id="email-error" class="field-error" role="status"></p>
+            </div>
+
+            <div class="field-group">
+              <label for="project-type" class="field-label">Type project</label>
+              <select id="project-type" name="project-type" class="field">
+                <option value="netwerk">Netwerkbeheer &amp; thuisnetwerk</option>
+                <option value="webserver">Webserver &amp; Linux</option>
+                <option value="webapplicatie">Webtechnologie &amp; data-analyse</option>
+                <option value="stage">Stage</option>
+                <option value="andere">Andere vraag</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="bericht" class="field-label">Bericht</label>
+              <textarea id="bericht" name="bericht" rows="5" required placeholder="Vertel kort over je project of vraag..." class="field" aria-describedby="bericht-error"></textarea>
+              <p id="bericht-error" class="field-error" role="status"></p>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <p class="mono-meta" style="margin: 0;">* Naam, e-mailadres en bericht zijn verplicht.</p>
+              <button type="submit" class="btn btn-primary btn-block">
+                <span>Verstuur bericht</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Proces / Wat gebeurt er hierna? -->
+      <section class="grid-3" aria-label="Verloop na contactaanvraag">
+        <article class="grid-cell">
+          <div>
+            <h2 class="cell-heading"><span class="mono-index">01 //</span> Bericht ontvangen</h2>
+            <p class="cell-body">
+              Je vraag komt rechtstreeks binnen via het formulier. Je gegevens worden enkel gebruikt om te antwoorden.
+            </p>
+          </div>
+        </article>
+
+        <article class="grid-cell">
+          <div>
+            <h2 class="cell-heading"><span class="mono-index">02 //</span> Korte reactie</h2>
+            <p class="cell-body">
+              Ik bekijk je vraag en doe mijn best om binnen 3 dagen te antwoorden.
+            </p>
+          </div>
+        </article>
+
+        <article class="grid-cell">
+          <div>
+            <h2 class="cell-heading"><span class="mono-index">03 //</span> Antwoorden</h2>
+            <p class="cell-body">
+              Heb je na mijn antwoord nog vragen, dan mag je altijd terugsturen.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="swiss-footer">
+      <p style="margin: 0;">© <span data-jaar>2026</span> Senne Van Ginckel — Sint-Lenaarts, BE</p>
+      <nav class="footer-links" aria-label="Footernavigatie">
+        <a href="index.html">Info</a>
+        <a href="projecten.html">Portfolio</a>
+        <a href="https://github.com/herosenne" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/senne-van-ginckel-29a315447/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

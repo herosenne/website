@@ -1,0 +1,38 @@
+[
+  {
+    "nummer": "01",
+    "titel": "Debian Webserver",
+    "tags": "Debian · Linux CLI · UFW",
+    "afbeelding": "images/debian-server.jpg",
+    "alt": "Logo van Debian Linux voor het webserverproject",
+    "url": "project-debian.html",
+    "beschikbaar": true
+  },
+  {
+    "nummer": "02",
+    "titel": "Monitoring & Homelab",
+    "tags": "Monitoring · Netwerk · Routing",
+    "afbeelding": "images/homelab.jpg",
+    "alt": "Overzicht van het thuisnetwerk en netwerkbekabeling",
+    "url": "#",
+    "beschikbaar": false
+  },
+  {
+    "nummer": "03",
+    "titel": "Data-analyse & Web",
+    "tags": "Webtechnologie · Data",
+    "afbeelding": "images/data-analyse.jpg",
+    "alt": "Visualisatie van data-analyse en webtechnologie project",
+    "url": "#",
+    "beschikbaar": false
+  },
+  {
+    "nummer": "04",
+    "titel": "AI & Automatisering",
+    "tags": "AI · Workflows",
+    "afbeelding": "images/ai.jpg",
+    "alt": "Conceptuele afbeelding voor AI en automatisering",
+    "url": "#",
+    "beschikbaar": false
+  }
+]

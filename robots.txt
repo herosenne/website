@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://senne-van-ginckel.netlify.app/sitemap.txt
