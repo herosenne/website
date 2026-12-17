@@ -129,7 +129,8 @@
 
         <!-- Rechterkolom: Netlify Form -->
         <div class="contact-form-col">
-          <form name="contact" method="POST" action="/bedankt.html" data-netlify="true" class="form-stack">
+          <form name="contact" method="POST" action="/bedankt.html" data-netlify="true" netlify-honeypot="bot-field" class="form-stack">
+
             <input type="hidden" name="form-name" value="contact" />
             <p class="hidden-honeypot">
               <label>Laat dit veld leeg: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
